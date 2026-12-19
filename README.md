@@ -2,6 +2,8 @@
 
 # LocalProspects MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bennettblackcode-localprospects-mcp-62f67cf0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bennettblackcode-localprospects-mcp-62f67cf0)
+
 Official remote MCP server for [LocalProspects](https://localprospects.ai). Let Claude, ChatGPT, Cursor, Cline or any MCP client find local businesses on live Google Maps data, enriched with owner names, business emails, phone line types (mobile, landline, VoIP) and social profiles, then export the leads.
 
 - **Endpoint:** `https://localprospects.ai/api/mcp` (Streamable HTTP)
